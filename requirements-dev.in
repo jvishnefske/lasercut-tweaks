@@ -1,0 +1,3 @@
+# Test dependencies (the script itself runs on Windows with pywin32).
+pytest
+pytest-cov
